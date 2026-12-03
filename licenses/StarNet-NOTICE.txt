@@ -1,0 +1,4 @@
+The frame encoder in hyper_leaer.py adapts the StarNet spatial block by Xu Ma.
+Hyper-LEAER reduces its hidden width and uses it in a spatiotemporal encoder.
+Source: https://github.com/ma-xu/Rewrite-the-Stars
+License: Apache License, Version 2.0 (StarNet-Apache-2.0.txt).
